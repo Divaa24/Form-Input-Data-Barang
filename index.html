@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Diva</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form action="" id="form" enctype="multipart/form-data">
+        <h1>Form Input Stok Barang</h1>
+
+        <label for="kode-produk">Kode Produk</label>
+        <input
+          type="text"
+          id="kode-produk"
+          name="kode-produk"
+          value="MD-000"
+          placeholder="Kode Produk"
+          readonly
+        />
+
+        <label for="nama-produk">Nama Produk</label>
+        <input
+          type="text"
+          id="nama-produk"
+          name="nama-produk"
+          placeholder="Nama Produk"
+        />
+
+        <label for="harga-produk">Harga Produk</label>
+        <input
+          type="text"
+          id="harga-produk"
+          name="harga-produk"
+          placeholder="Harga Produk"
+        />
+
+        <label for="satuan">Satuan</label>
+        <select name="satuan" id="satuan">
+          <option value="Gelas">Gelas</option>
+          <option value="Botol">Botol</option>
+          <option value="Piring">Piring</option>
+        </select>
+
+        <label for="kategori">Kategori</label>
+        <select name="kategori" id="kategori">
+          <option value="Minuman dingin">Minuman dingin</option>
+          <option value="Kopi Hitam">Kopi Hitam</option>
+          <option value="Makanan">Makanan</option>
+        </select>
+
+        <label for="url">Url Gambar</label>
+        <input
+          type="url"
+          id="url"
+          name="url"
+          placeholder="Masukkan URL Gambar"
+        />
+
+        <label for="stok-awal">Stok Awal</label>
+        <input
+          type="number"
+          id="stok-awal"
+          name="stok-awal"
+          placeholder="Stok Awal"
+        />
+
+        <button type="button" onclick="saveForm()">Simpan</button>
+      </form>
+
+      <div id="productTable">
+        <h1>TABLE STOK BARANG</h1>
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Kode Produk</th>
+              <th>Nama Produk</th>
+              <th>Harga Produk</th>
+              <th>Satuan</th>
+              <th>Kategori</th>
+              <th>Gambar Produk</th>
+              <th>Stok Awal</th>
+              <th>Modify</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="function.js"></script>
+  </body>
+</html>
